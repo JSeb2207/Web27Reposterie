@@ -16,17 +16,26 @@ sudo systemctl start docker
 
 sudo usermod -aG docker ec2-user
 
-git clone https://github.com/JSeb2207/Web27Reposterie.git /home/ec2-user/app
+# Clonar repositorio solo si no existe
+if [ ! -d "/home/ec2-user/app" ]; then
+  git clone https://github.com/JSeb2207/Web27Reposterie.git /home/ec2-user/app
+fi
 
-chown -R ec2-user:ec2-user /home/ec2-user/app
+sudo chown -R ec2-user:ec2-user /home/ec2-user/app
 
-sudo docker build \
+# Eliminar contenedor viejo si existe
+sudo docker rm -f reposteria-api || true
+
+# Construir imagen Docker
+sudo docker build --no-cache \
 -t reposteria-api \
 -f /home/ec2-user/app/api/Dockerfile \
 /home/ec2-user/app
 
+# Esperar a MongoDB y RabbitMQ
 sleep 30
 
+# Ejecutar API
 sudo docker run -d \
 --restart=always \
 --name reposteria-api \

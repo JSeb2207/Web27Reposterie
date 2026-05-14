@@ -331,4 +331,5 @@ tofu apply -target=aws_instance.rabbitmq
 
 ## Autor
 
-Proyecto académico desarrollado para arquitectura distribuida, contenedores Docker y despliegue cloud con AWS.
+Manuel Alejandro Quiceno
+Juan Sebastian Ramirez Palomino

@@ -1,14 +1,14 @@
 # Definimos las variables para no hardcodear todo si es posible
 variable "vpc_id" {
-  default = "vpc-03b4965a077441f3b"
+  default = "vpc-02444382d5e76348c"
 }
 
 variable "subnet_id" {
-  default = "subnet-09a9c5ac411f4368e"
+  default = "subnet-04d18c174356461c7"
 }
 
 variable "subnet_id_2" {
-  default = "subnet-011052e8c917f684f"
+  default = "subnet-006dc4e2f69022b79"
 }
 
 variable "ami_id" {

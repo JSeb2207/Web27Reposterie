@@ -25,6 +25,8 @@ sudo docker build \
 -f /home/ec2-user/app/api/Dockerfile \
 /home/ec2-user/app
 
+sleep 30
+
 sudo docker run -d \
 --restart=always \
 --name reposteria-api \

@@ -331,5 +331,5 @@ tofu apply -target=aws_instance.rabbitmq
 
 ## Autor
 
-Manuel Alejandro Quiceno
+Manuel Alejandro Quiceno y
 Juan Sebastian Ramirez Palomino
